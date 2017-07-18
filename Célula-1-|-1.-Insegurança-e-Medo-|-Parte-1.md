@@ -41,11 +41,11 @@ As casas, carros, lojas e escritórios se enchem de parafernálias eletrônicas 
 
 ### Perguntas para debate na célula:
 
-*1) Você sente algum tipo de insegurança ou medo? Por quê?*
+**1) Você sente algum tipo de insegurança ou medo? Por quê?**
 
 Resposta pessoal. Leve as pessoas a manifestarem seus medos e inseguranças tentando extrair exemplos para os demais.
 
-*2) Como a sua vida é afetada por estes medos?*
+**2) Como a sua vida é afetada por estes medos?**
 
 Resposta pessoal. Procure ressaltar os casos mais expressivos de forma a provocar a reflexão das pessoas sobre o problema.
 
@@ -72,11 +72,11 @@ Quando nós deixarmos Deus colocar o nosso interior em ordem não haverá mais l
 
 ### Perguntas para debate na célula:
 
-*1) Em Gn. 1: 26, como você define a missão de “dominar” dada por Deus?*
+**1) Em Gn. 1: 26, como você define a missão de “dominar” dada por Deus?**
 
 Quando deus criou o homem, deu-lhe o domínio sobre os animais e a terra; contudo, o homem ao pecar permitiu que a insegurança e o medo tomassem espaço em seu coração e, assim, ser dominado.
 
-*2) Como você tem vivenciado o que Deus nos garante em Romanos 8: 28: “E sabemos que todas as coisas contribuem juntamente para o bem daqueles que amam a  Deus...”?*
+**2) Como você tem vivenciado o que Deus nos garante em Romanos 8: 28: “E sabemos que todas as coisas contribuem juntamente para o bem daqueles que amam a  Deus...”?**
 
 Resposta pessoal. Deus fará o bem surgir de todas as aflições, provações, perseguições e sofrimentos. O bem que Seus leva a efeito é conformar-nos à imagem de Cristo e, finalmente, levar a efeito a nossa glorificação.
 
